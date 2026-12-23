@@ -1,0 +1,31 @@
+The problem: Property managers and landlords need to manage tenants, leases, rent collections, maintenance requests, inspections, expenses and property performance. Poor coordination can create payment delays, unresolved maintenance and disputes.
+
+The product: A property operations platform for residential and commercial property managers.
+
+Core modules:
+
+Property and unit records.
+
+Tenant registration and lease management.
+
+Rent schedules and payment records.
+
+Automated reminders.
+
+Maintenance requests and work orders.
+
+Inspection records and photos.
+
+Expense and income reports.
+
+Owner and tenant portals.
+
+Who pays: Property management companies, commercial landlords, residential developers and multi-property owners.
+
+Revenue model: Subscription per property or unit, implementation fees, optional maintenance coordination and reporting.
+
+How to win: Begin with property managers overseeing multiple units. Make rent visibility, maintenance tracking and tenant communication excellent before adding complex property-investment analytics.
+
+Commercial caution: This is an established software category with competitors. You need a clear segment or local advantage—such as multi-language support, local payment workflows, or easier onboarding—to win.
+
+My assessment: Pain 4/5 · Buyer clarity 4/5 · Recurring revenue 5/5 · Global potential 4/5 · Buildability 4/5.

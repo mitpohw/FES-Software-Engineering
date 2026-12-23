@@ -1,0 +1,31 @@
+The problem: Agricultural buyers, cooperatives, aggregators and distributors need to coordinate producers, quantities, quality checks, collection points, storage, transport and deliveries. Weak records can make it difficult to understand supply, trace batches and manage payments.
+
+The product: A B2B agricultural operations and supply-chain platform—not simply a public marketplace.
+
+Core modules:
+
+Farmer and supplier registration.
+
+Produce collection and weighing records.
+
+Quality inspection and grading.
+
+Warehouse and batch inventory.
+
+Buyer orders and fulfillment.
+
+Transport and delivery tracking.
+
+Supplier payment records.
+
+Batch traceability and reporting.
+
+Who pays: Agricultural cooperatives, produce aggregators, processors, exporters and institutional buyers.
+
+Revenue model: Subscription per cooperative or business, transaction or shipment fees where appropriate, implementation and reporting services.
+
+How to win: Start with one crop, one supply chain and one region. Build offline-capable data capture because field connectivity may be unreliable. Secure a buyer or aggregator before attempting to build a large two-sided marketplace.
+
+Commercial caution: The need for better agricultural coordination is credible, but the specific willingness of local cooperatives or aggregators to pay for this platform needs direct field validation. Do not confuse social impact with a viable business model.
+
+My assessment: Pain 5/5 · Buyer clarity 3/5 · Recurring revenue 4/5 · Global potential 5/5 · Buildability 3/5.

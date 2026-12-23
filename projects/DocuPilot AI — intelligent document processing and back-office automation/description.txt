@@ -1,0 +1,35 @@
+The problem: Businesses spend significant time extracting information from invoices, receipts, purchase orders, forms, contracts and other documents. Staff manually enter data, compare documents and chase missing information.
+
+The product: An AI-assisted document processing and approval platform.
+
+Core modules:
+
+Upload PDF, image and scanned documents.
+
+OCR and AI extraction of relevant fields.
+
+Invoice and purchase-order matching.
+
+Human review and correction.
+
+Approval workflows.
+
+Export to accounting or business systems.
+
+Duplicate-document detection.
+
+Searchable document archive and audit history.
+
+Who pays: Accounting firms, distributors, import/export businesses, procurement departments, finance teams and professional-service companies.
+
+Revenue model: Subscription plus document-processing usage, implementation and custom integrations.
+
+Demand evidence: OECD's 2026 SME research found that customized AI applications are being used for business functions such as demand prediction, while adoption of more complex tailored systems remains limited. That suggests an opportunity for focused automation products, but you must prove accuracy and return on investment with real customers. 
+
+OECD
+
+How to win: Pick one document workflow first—such as supplier invoice extraction and approval. Measure time saved and error reduction. Never allow AI-extracted financial data to silently become authoritative without validation and a human-review path.
+
+First paying customer: An accounting or distribution business processing a high volume of invoices each month.
+
+My assessment: Pain 4/5 · Buyer clarity 4/5 · Recurring revenue 5/5 · Global potential 5/5 · Buildability 3/5.

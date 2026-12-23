@@ -1,0 +1,36 @@
+The problem: Contractors can lose control of budgets, materials, labour, procurement, schedules and project changes when information is scattered across spreadsheets, paper records and messaging groups.
+
+The product: A practical construction management platform for small and medium-sized contractors.
+
+Core modules:
+
+Project and site management.
+
+Estimates, bills of quantities and budgets.
+
+Procurement and supplier records.
+
+Materials and equipment tracking.
+
+Daily site reports with photos.
+
+Labour and task allocation.
+
+Change orders and variation tracking.
+
+Progress reports and cash-flow monitoring.
+
+Who pays: General contractors, subcontractors, property developers, engineering firms and construction consultants.
+
+Revenue model: Subscription per company or active project, paid implementation and premium project reporting.
+
+Demand evidence: KPMG's 2025/2026 construction survey identifies fragmented scheduling and procurement tools, integration difficulties and skills gaps as technology-adoption challenges. A separate 2026 survey of construction companies reported that efficiency and cost reduction were leading reasons for adopting construction management software. 
+
+KPMG Assets
++1
+
+How to win: Start with cost control, materials and site reporting. Avoid trying to recreate complex BIM or enterprise construction suites in version one.
+
+First paying customer: A contractor managing several active projects and struggling to consolidate site expenses.
+
+My assessment: Pain 5/5 · Buyer clarity 4/5 · Recurring revenue 4/5 · Global potential 5/5 · Buildability 3/5.

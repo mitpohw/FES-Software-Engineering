@@ -1,0 +1,77 @@
+The problem: Freight forwarders and logistics operators must coordinate shipments, documents, transport providers, customer updates, delivery deadlines and unexpected delays. Some still depend on spreadsheets, email and messaging applications.
+
+The product: A shipment operations platform that provides visibility from booking to delivery.
+
+Core modules:
+
+Customer quotations and booking.
+
+Shipment records and milestones.
+
+Document storage and checklists.
+
+Container or consignment tracking.
+
+Delay and exception alerts.
+
+Customer tracking portal.
+
+Delivery confirmation and proof of delivery.
+
+Operational and profitability reports.
+
+Who pays: Freight forwarders, import/export businesses, customs-clearing companies, transport operators and third-party logistics providers.
+
+Revenue model: Monthly subscription based on shipments, users or branches; paid onboarding; enterprise integrations.
+
+Demand evidence: A 2025 freight-forwarding study reported that only 23% of surveyed forwarders used real-time freight visibility solutions. Another report found that 90% of surveyed shippers considered technology capabilities very or extremely important when selecting logistics providers. 
+
+7221586.fs1.hubspotusercontent-na1.net
++1
+
+How to win: Do not start by trying to become a global carrier-tracking network. Begin with workflow management, document control, milestone updates and a customer portal. Add carrier integrations later.
+
+First paying customer: A small or mid-sized freight forwarder that regularly updates customers manually.
+
+My assessment: Pain 5/5 · Buyer clarity 4/5 · Recurring revenue 5/5 · Global potential 5/5 · Buildability 3/5.
+
+4. ClinicDesk — private clinic administration and patient operations
+
+
+
+The problem: Clinics need reliable appointment scheduling, patient administration, billing, records management, follow-up and reporting. Fragmented administrative workflows can lead to delays, missed appointments and poor operational visibility.
+
+The product: A clinic operations platform, initially focused on administrative workflows rather than attempting to replace a complete national electronic medical-record system.
+
+Core modules:
+
+Patient registration and demographics.
+
+Appointment booking and queue management.
+
+Billing and receipts.
+
+Visit administration and follow-up reminders.
+
+Staff and department management.
+
+Basic inventory and stock alerts.
+
+Reports and audit trails.
+
+Secure document management.
+
+Who pays: Private clinics, dental practices, diagnostic centres and specialist outpatient facilities.
+
+Revenue model: Monthly subscription per facility or branch, implementation and data migration fees, support contracts.
+
+Demand evidence: Ethiopia's Ministry of Health is pursuing a unified digital-health infrastructure, including electronic medical records, health payments and supply-chain systems. JSI also describes work to improve private-facility health-information reporting. This demonstrates an active digital-health transformation, although it does not establish that every private clinic will buy a new product. 
+
+Ministry of Health Ethiopia
++2
+
+How to win: Focus on ease of use, security, reliable backups and local reporting requirements. Do not claim compliance or interoperability until it has actually been tested and approved. Patient data requires strong privacy and access controls.
+
+First paying customer: A private outpatient clinic or dental practice with several staff members.
+
+My assessment: Pain 5/5 · Buyer clarity 4/5 · Recurring revenue 5/5 · Global potential 4/5 · Buildability 3/5.

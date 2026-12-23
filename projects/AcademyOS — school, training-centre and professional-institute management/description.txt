@@ -1,0 +1,37 @@
+The problem: Schools and training institutions must manage enrollment, fees, schedules, attendance, assessments, instructors, learning resources and communication with students or parents.
+
+The product: A combined institution-management and learning platform.
+
+Core modules:
+
+Student applications and enrollment.
+
+Course, class and timetable management.
+
+Attendance and instructor management.
+
+Fee collection and payment records.
+
+Exams, grades and certificates.
+
+Learning materials and assignments.
+
+Student progress dashboards.
+
+Parent and student communication.
+
+Online and blended learning.
+
+Who pays: Private schools, language institutes, vocational training centres, professional academies and corporate training providers.
+
+Revenue model: Monthly or annual institution licence, per-student pricing, setup and data migration, optional learning-content and examination modules.
+
+Demand evidence: UNICEF's 2026 global digital-education report identifies investment interest in systems integrated into institutional workflows, including learning management, assessment, finance and data platforms. 
+
+29
+
+How to win: Do not build just another course website. Build a system that helps an institution run its business and deliver education. Start with a single institution type—for example, language schools or professional training centres.
+
+First paying customer: A private training institute that manages multiple classes, instructors and recurring fee payments.
+
+My assessment: Pain 4/5 · Buyer clarity 5/5 · Recurring revenue 5/5 · Global potential 4/5 · Buildability 4/5.

@@ -1,0 +1,120 @@
+The problem: Many small businesses manage sales, purchases, stock, customer debts, supplier payments and cash flow using notebooks, spreadsheets and disconnected applications. Owners often cannot easily answer basic questions: What did we sell? Who owes us money? Which products are running out? Are we actually profitable?
+
+The product: A simple business management platform for a specific initial customer group—such as wholesalers, distributors and multi-branch retailers.
+
+Core modules:
+
+Sales, purchases, quotations and invoices.
+
+Inventory, stock movements and low-stock alerts.
+
+Customer accounts, debts and payment tracking.
+
+Supplier management and purchase orders.
+
+Cash-flow dashboard and profit reports.
+
+Staff accounts, roles and audit history.
+
+Mobile-friendly interface and downloadable reports.
+
+Payment-provider integration where supported.
+
+Who pays: Wholesalers, distributors, retail chains, small manufacturers and growing trading businesses.
+
+How it makes money:
+
+Monthly subscription per business or branch.
+
+Initial setup, migration and training fees.
+
+Premium reporting and integrations.
+
+Higher-priced multi-branch and enterprise plans.
+
+Why there is a real opportunity: Research on 800 Addis Ababa MSMEs found low adoption of digital technologies in business operations, despite owners' personal use of digital payments. Ethiopia's payment strategy also aims to expand merchant payment usage. 
+
+grp.cepr.org
++2
+
+How to win: Do not build another generic accounting package. Start with one underserved business type and make its daily operations dramatically easier. Support local workflows, currencies, languages and payment methods where commercially and technically feasible.
+
+First paying customer: A distributor or wholesaler that currently uses spreadsheets or paper records.
+
+My assessment: Pain 5/5 · Buyer clarity 5/5 · Recurring revenue 5/5 · Global potential 4/5 · Buildability 4/5.
+
+
+
+
+
+// question and analysisy required before the actual software development 
+
+
+
+23. What remains before Stage 2 approval?
+There are four particularly important activities.
+
+A. Commercial validation
+- Interview actual Ethiopian FMCG distributors.
+- Establish their current software and manual workflows.
+- Validate the most expensive operational problems.
+- Determine willingness to pay.
+- Identify the strongest product differentiation.
+
+
+B. Operational validation
+- Observe actual warehouse receiving, stock counting and dispatch.
+- Observe salesperson and vehicle workflows.
+- Verify packaging custody and return procedures.
+- Review real invoices, receipts, stock records and supplier documents with permission.
+
+
+C. Legal, accounting and tax validation
+- Verify applicable Ethiopian invoicing and tax requirements.
+- Review financial treatment of VAT, discounts, landed costs and deposits.
+- Validate data protection and applicable hosting obligations.
+- Review accounting-period and financial reporting requirements.
+
+
+
+D. Requirements consolidation
+- Reconcile all rule and functional requirement IDs.
+- Resolve dependencies and contradictions.
+- Produce a prioritized MVP requirements baseline.
+- Create testable user stories and acceptance criteria.
+- Produce a requirements traceability matrix.
+- Obtain formal approval.
+
+
+
+
+evaluation to ask the managaer and owner
+
+
+
+
+Vehicle stock discrepancies: 0/5
+answer:
+Field sales visibility: 0/5
+answer:
+Cash collection control: 0/5
+answer:
+Customer credit management: 0/5
+answer:
+
+Returnable packaging: 0/5
+answer:
+
+Warehouse and inventory: 0/5
+answer:
+
+Purchasing and supplier management: 0/5
+answer:
+
+Reporting and financial visibility: 0/5
+answer:
+
+Weighted score: 0.0/100
+
+
+Notes: 

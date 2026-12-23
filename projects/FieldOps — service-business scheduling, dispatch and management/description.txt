@@ -1,0 +1,35 @@
+The problem: Businesses providing installation, repairs and maintenance lose time coordinating technicians, scheduling jobs, tracking spare parts, preparing quotations and collecting payments.
+
+The product: A platform that manages the complete service job lifecycle.
+
+Core modules:
+
+Customer requests and quotations.
+
+Job scheduling and technician assignment.
+
+Technician mobile application or PWA.
+
+Work orders, checklists and photos.
+
+Spare-parts inventory.
+
+Job status and customer notifications.
+
+Invoices, payment status and service history.
+
+Recurring maintenance contracts.
+
+Who pays: Solar installation companies, electrical contractors, plumbing businesses, IT support providers, equipment maintenance firms, HVAC companies and security-system installers.
+
+Revenue model: Monthly subscription by company or technician, plus onboarding and premium integrations.
+
+Demand evidence: Software Advice's analysis of more than 6,000 buyer-adviser interactions found that 35% of field-service software buyers used manual methods and 36% relied on non-specialized tools. Buyers commonly reported inefficiency and limited functionality. 
+
+Software Advice
+
+How to win: Build for one trade first. For example, a solar installation and maintenance company needs equipment records, installation checklists, warranty tracking and recurring inspections. Those details make the product more valuable than generic task-management software.
+
+First paying customer: A company with five or more technicians and recurring service jobs.
+
+My assessment: Pain 5/5 · Buyer clarity 5/5 · Recurring revenue 5/5 · Global potential 5/5 · Buildability 4/5.

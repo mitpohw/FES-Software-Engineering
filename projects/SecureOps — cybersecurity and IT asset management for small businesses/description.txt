@@ -1,0 +1,36 @@
+The problem: Small businesses often have limited visibility into their devices, networks, software, backups, accounts and security configuration. They may not know which devices are exposed, whether backups work or who has access to critical systems.
+
+The product: A security and IT operations platform for small organizations, with an optional managed-service offering.
+
+Core modules:
+
+IT asset and device inventory.
+
+Network and system documentation.
+
+Account and access review.
+
+Security configuration checklists.
+
+Backup status and recovery evidence.
+
+Patch and update tracking.
+
+Incident register and response workflow.
+
+Management risk reports.
+
+Who pays: SMEs, schools, clinics, accounting firms, professional offices and managed IT service providers.
+
+Revenue model: Monthly per-site or per-device subscription, security assessment fees, managed support contracts and enterprise onboarding.
+
+Demand evidence: Verizon's 2026 Data Breach Investigations Report highlights system intrusion, web-application attacks and social engineering among the leading breach patterns affecting smaller organizations. The report also emphasizes the role of external threats and financially motivated attackers. 
+
+Verizon
++1
+
+How to win: Package the software with a real service: network assessment, secure configuration, backup verification and ongoing monitoring. Avoid promising that a dashboard alone makes a company secure. Security testing must be authorized and carefully scoped.
+
+First paying customer: A small organization with a network, multiple staff accounts and no formal IT-security process.
+
+My assessment: Pain 5/5 · Buyer clarity 4/5 · Recurring revenue 5/5 · Global potential 5/5 · Buildability 3/5.
